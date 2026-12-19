@@ -2,6 +2,9 @@
 	"name": "odyssey-theme",
 	"version": "2.0.2",
 	"private": false,
+	"engines": {
+		"node": "24.x"
+	},
 	"repository": {
 		"type": "git",
 		"url": "git@github.com:treefarmstudio/odyssey-theme"
